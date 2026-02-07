@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jasmine Spec Runner v2.8.0</title>
+  <link rel="stylesheet" href="jasmine/jasmine-2.8.0/jasmine.css" />
+  <link rel="stylesheet" href="main.css" />
+  <script src="jasmine/jasmine-2.8.0/jasmine.js"></script>
+  <script src="jasmine/jasmine-2.8.0/jasmine-html.js"></script>
+  <script src="jasmine/jasmine-2.8.0/boot.js"></script>
+
+  <!-- They import Jasmine files -->
+
+  <!--now, import source file -->
+  <script src="src/app.js"></script>
+  <!-- import spect file to add functionalities -->
+  <script src="tests/FunctionsTest.js"></script>
+
+</head>
+
+
+<!-- We should do Tasks in Form Page -->
+
+<body>
+
+     <div class="container">
+  <!-- ================================
+       TODO 1: Add a form heading
+       - Use <h1> or <h2>
+       - Include the word "Survey" in the heading
+  ================================== -->
+     <h1>Survey</h1>
+
+     
+  <!-- ================================
+       TODO 2: Create the form
+       - Use <form> element
+       - Action can be "#"
+       - Method can be "post"
+  ================================== -->
+     <form action="#" method="post">
+
+
+    <!-- ================================
+         TODO 3: Add Name Input
+         - Type: text
+         - Name: "name"
+         - Placeholder: any descriptive text
+         - Required attribute must be present
+    ================================== -->
+          <label>
+               Name
+               <input type="text" name="name" placeholder="Enter your name.." required />
+          </label>
+
+
+    <!-- ================================
+         TODO 4: Add Email Input
+         - Type: email
+         - Name: "email"
+         - Placeholder: any descriptive text
+         - Required attribute must be present
+    ================================== -->
+          <label>
+               Email
+               <input type="email" name="email" placeholder="Enter your email..." required />
+          </label>
+
+    <!-- ================================
+         TODO 5: Add Radio Buttons
+         - At least 1 set of radio buttons
+         - Each radio must have a visible label
+         - Example: Gender
+    ================================== -->
+          <div class="radio-group">
+               <label><input type="radio" name="gender" value="male"/>Male</label>
+               <label><input type="radio" name="gender" value="female"/>Female</label>
+          </div>
+
+
+    <!-- ================================
+         TODO 6: Add Checkboxes
+         - At least 1 set of checkboxes
+         - Each checkbox must have a visible label
+         - Example: Interests
+    ================================== -->
+          <div class="checkbox-group">
+               <label><input type="checkbox" name="interests" value="sports"/>Sports</label>
+               <label><input type="checkbox" name="interests" value="music"/>Music</label>
+          </div>
+
+
+    <!-- ================================
+         TODO 7: Add Select Dropdown
+         - Use <select> element
+         - Must have at least 2 <option> elements
+    ================================== -->
+          <label>
+               How did you hear about us?
+               <select name="referrer">
+                    <option value="friends">Friends</option>
+                    <option value="internet">Internet</option>
+               </select>
+          </label>
+
+
+    <!-- ================================
+         TODO 8: Add Submit Button
+         - Can be <button> or <input type="submit">
+    ================================== -->
+          <button type="submit">Submit</button>
+
+     </form>
+     </div>
+
+</body>
+</html>
